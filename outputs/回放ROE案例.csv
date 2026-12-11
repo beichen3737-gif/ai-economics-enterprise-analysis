@@ -1,0 +1,3 @@
+﻿firm_id,report_year,report_id,net_profit,equity,roe_prior_report_id,prior_ref_equity,roe_ref,roe_check,prior_selected_id,prior_selected_equity,roe_selected,时点,重算二说明
+E000030,2022,REP-E000030-2022-1,-792.38,5369.91,,,,指标未引用前档,REP-E000030-2021-1,2662.2,-0.19730307478358738,早期,可计算
+E000030,2022,REP-E000030-2022-1,-792.38,5369.91,REP-E000030-2021-1,2662.2,-0.19730307478358738,一致,REP-E000030-2021-1,2662.2,-0.19730307478358738,基准,可计算

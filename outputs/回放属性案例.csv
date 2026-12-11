@@ -1,0 +1,5 @@
+﻿firm_id,report_year,industry,profile_record_id,attr_version,attr_published_date,attr_match,时点,核查属性,is_key,list_record_id,key_version,key_published_date,key_match
+E000026,2022,,,,,无有效记录,早期,industry,,,,,
+E000026,2022,服务业,PRO-E000026-2,1,2023-08-15,匹配,基准,industry,,,,,
+E000042,2022,,,,,,早期,is_key,否,KEY-E000042-2022-1,1,2023-03-01,匹配
+E000042,2022,,,,,,基准,is_key,是,KEY-E000042-2022-2,2,2024-03-01,匹配

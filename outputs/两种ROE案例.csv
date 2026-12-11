@@ -1,0 +1,2 @@
+﻿firm_id,report_year,report_id,net_profit,equity,roe_prior_report_id,prior_ref_equity,roe_ref,prior_selected_id,prior_selected_equity,roe_selected,roe_difference
+E000953,2024,REP-E000953-2024-1,267.93,2382.37,REP-E000953-2023-1,-611.95,0.3026739417765276,REP-E000953-2023-2,-550.76,0.2925622812716681,-0.01011166050485951

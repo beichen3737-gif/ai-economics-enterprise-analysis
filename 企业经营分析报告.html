@@ -1,0 +1,60 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>企业经营分析 · 2019–2024</title><style>*{box-sizing:border-box}body{margin:0;background:white;color:#172a2d;font:16px/1.8 "Microsoft YaHei",sans-serif}
+    main{max-width:930px;margin:auto;padding:45px 30px 72px}header{border-top:5px solid #176e7c;border-bottom:1px solid #aab9b9;padding:20px 0}
+    header p,figcaption,footer{color:#516369;font-size:14px}h1{font-size:36px;line-height:1.27;margin:10px 0}h2{font-size:24px;margin:0 0 10px}
+    section{padding:26px 0;border-bottom:1px solid #ccd4d4}figure{margin:16px 0}img{width:100%;height:auto}table{border-collapse:collapse;min-width:100%;font-variant-numeric:tabular-nums;font-size:14px}
+    td,th{padding:8px;text-align:right;white-space:nowrap;border-bottom:1px solid #cdd8d9}th{background:#edf5f4;color:#174b50}.scroll{overflow-x:auto}footer{padding-top:20px}
+    @media(max-width:600px){main{padding:20px 16px}h1{font-size:28px}h2{font-size:21px}}@media print{section,figure{break-inside:avoid}main{padding:0}}</style><main><header><p>人工智能与经济学研究方法　/　企业经营分析</p><h1>企业利润率与收入变化</h1><p>2019–2024 年合成教学数据　·　基准资料截止 2026 年 1 月 1 日（不含当天）</p></header><section><h2>营业收入与利润率的分布</h2><p>六年合并的 4,855 条有效收入记录中，均值为 6,657.76 万元，中位数为 3,588.58 万元，最大值达 595,413.00 万元。少数高收入报告拉长右尾，均值对这些报告较敏感。利润率有 4,705 条有效记录，中位数为 8.05%，中间一半介于 -2.71% 和 18.75%，最低值为 -52.83%。亏损可以产生负利润率；收入为零的企业年度无法进入这个分布。</p><figure><img src="outputs/营业收入分布.png" alt="图 1 · 营业收入，万元"><figcaption>图 1 · 营业收入，万元</figcaption></figure><figure><img src="outputs/利润率分布.png" alt="图 2 · 企业利润率，%"><figcaption>图 2 · 企业利润率，%</figcaption></figure></section><section><h2>同一批企业，两种利润率</h2><p>2022 年服务业的 186 家企业使用相同有效样本。每家企业等权时，利润率为 10.16%；以合计净利润除以合计收入，结果为 5.91%，差 -4.25 个百分点。第二种算法相当于按营业收入加权，收入规模大的企业对该结果的影响更大。</p><div class="scroll"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>年度</th>
+      <th>行业</th>
+      <th>企业数</th>
+      <th>算术平均利润率（%）</th>
+      <th>汇总比率利润率（%）</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2022</td>
+      <td>服务业</td>
+      <td>186</td>
+      <td>10.16</td>
+      <td>5.91</td>
+    </tr>
+  </tbody>
+</table></div></section><section><h2>企业进出样本如何改变收入增幅</h2><p>2020 至 2021 年，全样本由 756 家变为 794 家，均值变化 -29.35 万元。固定为连续两年都有收入的 687 家企业，均值变化为 +222.96 万元。两种变化相差 252.30 万元。全样本还受企业进出报告样本影响；平衡样本描述持续可观察企业的变化。</p><div class="scroll"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>上年</th>
+      <th>本年</th>
+      <th>样本</th>
+      <th>上年企业数</th>
+      <th>本年企业数</th>
+      <th>上年均值（万元）</th>
+      <th>本年均值（万元）</th>
+      <th>均值变化（万元）</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2020</td>
+      <td>2021</td>
+      <td>全样本</td>
+      <td>756</td>
+      <td>794</td>
+      <td>6,355.93</td>
+      <td>6,326.58</td>
+      <td>-29.35</td>
+    </tr>
+    <tr>
+      <td>2020</td>
+      <td>2021</td>
+      <td>平衡样本</td>
+      <td>687</td>
+      <td>687</td>
+      <td>6,365.12</td>
+      <td>6,588.08</td>
+      <td>222.96</td>
+    </tr>
+  </tbody>
+</table></div><figure><img src="outputs/收入变化.png" alt="图 3 · 相邻年度平均收入变化，万元"><figcaption>图 3 · 相邻年度平均收入变化，万元</figcaption></figure></section><section><h2>一份修订财报改变了什么</h2><p>E000970 的 2022 年财报在 2023-07-01 之前可见的版本为 REP-E000970-2022-1，收入 10,890.6600 万元。到 2026-01-01 之前，可见 2024-02-01 公布的 REP-E000970-2022-2，收入 11,326.2900 万元，其替代字段指向 REP-E000970-2022-1。早期只能依据当时的披露判断；后来的修订改变了研究者可观察的金额。核实修订原因还需要更正公告和账项明细。合成教学数据能说明版本和样本选择的影响，实际政策效果还需要现实样本、比较组与识别设计。</p></section><footer>来源：课程七份原表。两张简表与 Notebook 第 8 小题共用同一份统计结果。图表和数据均在本地。</footer></main></html>
