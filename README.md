@@ -15,4 +15,4 @@ python -m scripts.verify_results
 也可用 VS Code 的 Jupyter 扩展打开 Notebook，选择同一 Python 环境，重启内核并运行全部单元格。数据路径从本题目录解析。脚本模式启动全新 Jupyter 内核并保存输出。核对后的输出表由本次运行覆盖。
 
 ## 工作与检查
-项目以合成教学数据重建企业年度样本。核心实现位于 scripts/clean.py、panel.py、analysis.py、replay.py 与 report.py，Notebook 在题面对应步骤实际调用。由 Codex 在本次委托中实施清洗、版本判断、指标、两次历史回放和本地核验。学生可从第 4 小题两种 ROE、原表案例和第 8 小题简表独立回查。主要取舍与复查位置见 [过程记录](notes/过程记录.md) 和 [迭代经验](notes/lessons.md)。本地 Git 历史见根目录的提交记录。
+项目以合成教学数据重建企业年度样本。核心实现位于 scripts/clean.py、panel.py、analysis.py、replay.py 与 report.py，Notebook 在题面对应步骤实际调用。第 4 小题的两种 ROE、原表案例和第 8 小题的简表都保留了复查入口。分析取舍、工具使用与复查位置见 [过程记录](notes/过程记录.md) 和 [迭代经验](notes/lessons.md)。本地 Git 历史见根目录的提交记录。
